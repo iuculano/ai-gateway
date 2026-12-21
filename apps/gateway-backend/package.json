@@ -22,13 +22,13 @@
     "stress:gateway": "bun run tests/stress/gateway.stress.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.74",
-    "@ai-sdk/azure": "4.0.94",
-    "@ai-sdk/google": "4.0.90",
-    "@ai-sdk/openai": "4.0.86",
-    "@ai-sdk/provider": "4.0.24",
-    "@ai-sdk/typesafe-ai": "3.0.15",
-    "@hono/zod-openapi": "^1.6.3",
+    "@ai-sdk/anthropic": "4.0.125",
+    "@ai-sdk/azure": "4.0.148",
+    "@ai-sdk/google": "4.0.145",
+    "@ai-sdk/openai": "4.0.140",
+    "@ai-sdk/provider": "4.0.43",
+    "@ai-sdk/typesafe-ai": "3.0.56",
+    "@hono/zod-openapi": "^1.6.4",
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "@repo/auth": "workspace:*",
     "@repo/clickhouse": "workspace:*",
@@ -37,18 +37,18 @@
     "@repo/hono": "workspace:*",
     "@repo/object-storage": "workspace:*",
     "@repo/redis": "workspace:*",
-    "ai": "7.0.177",
+    "ai": "7.1.14",
     "drizzle-orm": "^1.0.0-rc.5-5935859",
     "hono": "^4.13.8",
-    "lru-cache": "^11.5.3",
+    "lru-cache": "^11.6.0",
     "neverthrow": "^8.2.0",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@clickhouse/client": "1.24.1",
+    "@clickhouse/client": "1.26.0",
     "@repo/test-helpers": "workspace:*",
-    "@types/bun": "^1.4.2",
-    "openai": "7.55.0",
+    "@types/bun": "^1.4.5",
+    "openai": "7.77.0",
     "typescript": "^6.0.3"
   }
 }

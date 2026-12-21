@@ -11,7 +11,7 @@
     "test:integration": "bun test --preload ./tests/integration/setup.ts tests/integration"
   },
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/zod-openapi": "^1.6.4",
     "@repo/core": "workspace:*",
     "@repo/drizzle": "workspace:*",
     "@repo/hono": "workspace:*",
@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@repo/test-helpers": "workspace:*",
-    "@types/bun": "^1.4.2",
+    "@types/bun": "^1.4.5",
     "typescript": "^6.0.3"
   }
 }
