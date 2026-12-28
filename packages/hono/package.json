@@ -16,15 +16,15 @@
     "test:unit:coverage": "bun test --coverage tests/unit"
   },
   "dependencies": {
-    "@hono/prometheus": "^1.0.3",
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/prometheus": "^1.0.4",
+    "@hono/zod-openapi": "^1.7.0",
     "@repo/core": "workspace:*",
     "@repo/redis": "workspace:*",
     "hono": "^4.13.8"
   },
   "devDependencies": {
     "@repo/test-helpers": "workspace:*",
-    "@types/bun": "^1.4.2"
+    "@types/bun": "^1.5.0"
   },
   "peerDependencies": {
     "typescript": "^6.0.3"
